@@ -1,0 +1,44 @@
+mobile/src/layout/side-rail-strip.test.ts
+  s_f4de377c8c8c59::t_b5f62899301124 1-22
+mobile/src/mobile-web-shell/terminal-controls/terminal-key-rail.tsx
+  s_f4de377c8c8c59::t_b7483ad2a7a18d 109
+  s_f4de377c8c8c59::t_b0f6885e9fd0db 92-93,99-100
+mobile/src/mobile-web-shell/MobileWebShellScreen.tsx
+  s_f4de377c8c8c59::t_841469ba950813 335
+mobile/src/layout/side-rail-strip.ts
+  s_f4de377c8c8c59::t_a65f394468a4eb 12-17
+mobile/src/mobile-web-shell/terminal-controls/use-shell-key-rail.tsx
+  s_f4de377c8c8c59::t_0456f92da1b7da 107-110,117,119,130-131,133-138
+  s_f4de377c8c8c59::t_bf1856ab7cec20 29-30
+  s_f4de377c8c8c59::t_7bbc8aeb1b55e8 39-40
+  s_f4de377c8c8c59::t_d61c1b72ea40a4 96-103
+  s_f4de377c8c8c59::t_5f092019d13421 11
+  s_f4de377c8c8c59::t_9d75b6629439a7 32-38,41,53
+  s_f4de377c8c8c59::t_f96177c2ecdffc 189-194
+  s_f4de377c8c8c59::t_ffdec5224b75db 62-64,67-69,71
+  s_f4de377c8c8c59::t_356fc475c49d67 106,111,132,140-141,150-155,157-158,161-188,195
+  s_f4de377c8c8c59::t_c0b4b63ff2f1b8 1-10,12-14,16
+  s_f4de377c8c8c59::t_892125768ad31d 139
+  s_f4de377c8c8c59::t_a50c647c54bf84 156
+  s_f4de377c8c8c59::t_299949d017bea0 147
+  s_f4de377c8c8c59::t_5a7b87298e7c72 75
+  s_f4de377c8c8c59::t_8ff3af288a73ec 113
+  s_f4de377c8c8c59::t_d0567f6311a2a8 27-28
+  s_f4de377c8c8c59::t_0d39f90e4b84ad 31
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "572b910df46ef686a68b960a1c4e4feb1213bb15",
+  "prompts": {},
+  "sessions": {
+    "s_f4de377c8c8c59": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3e448891-6c49-4ff2-b760-d38e67824b3a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "David Boclé <bcldvd@users.noreply.github.com>"
+    }
+  }
+}
